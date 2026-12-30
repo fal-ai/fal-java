@@ -110,8 +110,6 @@ internal class FalClientKotlinImpl(
         options: SubscribeOptions,
         onQueueUpdate: OnStatusUpdate?,
     ): RequestOutput<Output> {
-        println(resultType)
-        println(options)
         val internalOptions =
             InternalSubscribeOptions.builder<Output>()
                 .input(input)
